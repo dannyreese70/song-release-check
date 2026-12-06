@@ -1,0 +1,18 @@
+song-release-check  v1.0.0  —  preset: streaming
+File: too-loud.wav  (689.1 KB (705,678 bytes))
+
+  PASS  Format / codec    WAV, pcm_s16le (PCM signed 16-bit little-endian)
+  PASS  Sample rate       44.1 kHz (44100 Hz)
+  PASS  Bit depth         16-bit (s16)
+  PASS  Channels          2 (stereo)
+  WARN  Duration          0:04 (4.00 s). This is shorter than 0:05, which is unusual for a finished song.
+  PASS  File size         689.1 KB (705,678 bytes)
+  WARN  Loudness          0.0 LUFS (common target around -14 LUFS); LRA 0.0 LU. This is hotter than common guidance. Loudness targets are recommendations, not a rule.
+  WARN  True peak         0.00 dBTP (common recommendation: at or below -1 dBTP). This is above that recommendation, not a hard rule.
+  PASS  Leading silence   0.00 s
+  PASS  Trailing silence  0.00 s
+  WARN  Clipping          max volume 0.00 dB; possible sample clipping
+
+RESULT: WARN
+
+This preset is common guidance only. It is not an official requirement of any company or distributor.

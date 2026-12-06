@@ -1,0 +1,63 @@
+{
+  "streaming": {
+    "description": "Common guidance for sending a song to a streaming distributor. This is not an official requirement of any company.",
+    "allowed_extensions": [
+      ".wav",
+      ".aiff",
+      ".aif",
+      ".flac",
+      ".mp3",
+      ".m4a"
+    ],
+    "ok_sample_rates": [
+      44100,
+      48000
+    ],
+    "preferred_sample_rate": 44100,
+    "min_bit_depth": 16,
+    "preferred_bit_depth": 16,
+    "min_mp3_bitrate_kbps": 192,
+    "preferred_mp3_bitrate_kbps": 320,
+    "max_channels": 2,
+    "preferred_channels": 2,
+    "lufs_target": -14.0,
+    "lufs_warn_low": -16.0,
+    "lufs_warn_high": -11.0,
+    "true_peak_dbtp_max": -1.0,
+    "max_leading_silence_sec": 3.0,
+    "max_trailing_silence_sec": 3.0,
+    "clipping_max_volume_db": -0.1,
+    "min_duration_sec": 5.0,
+    "max_duration_sec": null,
+    "max_file_size_mb": null
+  },
+  "live-show": {
+    "description": "Limits that match the DANNYREESE70 LIVE public submission form (MP3, WAV, or M4A, max 24 MB and 7 minutes). Other checks are common guidance only, not official rules of any company.",
+    "allowed_extensions": [
+      ".mp3",
+      ".wav",
+      ".m4a"
+    ],
+    "ok_sample_rates": [
+      44100,
+      48000
+    ],
+    "preferred_sample_rate": 44100,
+    "min_bit_depth": 16,
+    "min_mp3_bitrate_kbps": 128,
+    "preferred_mp3_bitrate_kbps": 192,
+    "max_channels": 2,
+    "preferred_channels": 2,
+    "lufs_target": -14.0,
+    "lufs_warn_low": -18.0,
+    "lufs_warn_high": -10.0,
+    "true_peak_dbtp_max": -1.0,
+    "max_leading_silence_sec": 5.0,
+    "max_trailing_silence_sec": 5.0,
+    "clipping_max_volume_db": -0.1,
+    "min_duration_sec": null,
+    "max_duration_sec": 420.0,
+    "max_file_size_mb": 24,
+    "max_file_size_bytes": 25165824
+  }
+}

@@ -1,0 +1,18 @@
+song-release-check  v1.0.0  —  preset: live-show
+File: too-long.mp3  (6.5 MB (6,801,074 bytes))
+
+  PASS  Format / codec    MP3 (MPEG audio layer 3)
+  PASS  Sample rate       44.1 kHz (44100 Hz)
+  PASS  Bitrate           128 kbps (mp3); 192 kbps is a common high-bitrate target
+  PASS  Channels          2 (stereo)
+  FAIL  Duration          7:05 (425.04 s). This preset's limit is 7:00.
+  PASS  File size         6.5 MB (6,801,074 bytes); limit is 24.0 MB (25,165,824 bytes)
+  PASS  Loudness          -15.1 LUFS (common target around -14 LUFS); LRA 0.0 LU
+  PASS  True peak         -14.40 dBTP (common recommendation: at or below -1 dBTP)
+  PASS  Leading silence   0.00 s
+  PASS  Trailing silence  0.00 s
+  PASS  Clipping          max volume -14.40 dB; no clipping hint
+
+RESULT: FAIL
+
+The file size and length limits match the DANNYREESE70 LIVE submission form at https://liveonairradiomusicreview.com/submit/. Other checks in this preset are common guidance only, not official rules of any company.

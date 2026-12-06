@@ -1,0 +1,34 @@
+{
+  "streaming-hot": {
+    "description": "Example of a custom preset. This one uses a slightly hotter loudness window than the built-in streaming preset. It is still only common guidance, not an official requirement of any company.",
+    "allowed_extensions": [
+      ".wav",
+      ".aiff",
+      ".aif",
+      ".flac",
+      ".mp3",
+      ".m4a"
+    ],
+    "ok_sample_rates": [
+      44100,
+      48000
+    ],
+    "preferred_sample_rate": 44100,
+    "min_bit_depth": 16,
+    "preferred_bit_depth": 16,
+    "min_mp3_bitrate_kbps": 192,
+    "preferred_mp3_bitrate_kbps": 320,
+    "max_channels": 2,
+    "preferred_channels": 2,
+    "lufs_target": -13.0,
+    "lufs_warn_low": -15.0,
+    "lufs_warn_high": -10.0,
+    "true_peak_dbtp_max": -1.0,
+    "max_leading_silence_sec": 3.0,
+    "max_trailing_silence_sec": 3.0,
+    "clipping_max_volume_db": -0.1,
+    "min_duration_sec": 5.0,
+    "max_duration_sec": null,
+    "max_file_size_mb": null
+  }
+}

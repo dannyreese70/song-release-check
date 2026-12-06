@@ -1,0 +1,18 @@
+song-release-check  v1.0.0  —  preset: streaming
+File: my-song.wav  (1.4 MB (1,517,118 bytes))
+
+  PASS  Format / codec    WAV, pcm_s16le (PCM signed 16-bit little-endian)
+  PASS  Sample rate       44.1 kHz (44100 Hz)
+  PASS  Bit depth         16-bit (s16)
+  PASS  Channels          2 (stereo)
+  PASS  Duration          0:09 (8.60 s)
+  PASS  File size         1.4 MB (1,517,118 bytes)
+  PASS  Loudness          -14.1 LUFS (common target around -14 LUFS); LRA 0.1 LU
+  PASS  True peak         -14.00 dBTP (common recommendation: at or below -1 dBTP)
+  PASS  Leading silence   0.30 s
+  PASS  Trailing silence  0.30 s
+  PASS  Clipping          max volume -14.00 dB; no clipping hint
+
+RESULT: PASS
+
+This preset is common guidance only. It is not an official requirement of any company or distributor.
